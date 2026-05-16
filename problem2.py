@@ -1,0 +1,1 @@
+#Palindrome Check(Approach:Two array with alphates frequency count if frequency match then check the case sentive and printing the result)
