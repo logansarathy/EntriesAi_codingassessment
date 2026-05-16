@@ -1,0 +1,1 @@
+#Second Largest Array (Approach:Using two pointer and finding the largest number index and printing the index-1 value in the output.Two handle the not possible value usinf if else statement)
