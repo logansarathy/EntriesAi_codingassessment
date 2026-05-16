@@ -1,0 +1,1 @@
+#Word Frequency Counter(Approach:Using two pointer and alphates frequency array and check and store the array alphates frequency in the array and using the for loop to check the match frequency of the array and print if the array frequency is equal using while if else for case sentive)
